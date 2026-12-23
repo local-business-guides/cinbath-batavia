@@ -14,8 +14,8 @@
 - Tile contractor
 
 ## Guides
+- [Tile contractor Batavia for Bathroom Projects](https://local-business-guides.github.io/cinbath-batavia/tile-contractor-batavia/): Tile contractor Batavia homeowners can plan bathroom tile updates with CinBath, from floors to showers. Call us today to discuss your project.
 - [Safety Shower in Batavia](https://local-business-guides.github.io/cinbath-batavia/safety-shower-batavia/): If you are asking about a safety shower in batavia, first clarify whether you mean a safer shower at home or an emergency rinse station for a workplace.
-- [Walk in shower Cincinnati: A Homeowner's Planning Guide](https://local-business-guides.github.io/cinbath-batavia/walk-in-shower-cincinnati/): Plan a walk in shower Cincinnati homeowners can use comfortably. Review fit, tile, and prep, then call CinBath in Batavia to discuss your project.
 - [Walk in Shower in Batavia](https://local-business-guides.github.io/cinbath-batavia/walk-in-shower-batavia/): If you're searching for a walk in shower in Batavia, the right project starts with a design that fits your bathroom and controls water properly.
 - [Walk in Tub in Batavia](https://local-business-guides.github.io/cinbath-batavia/walk-in-tub-batavia/): If you are asking about a walk in tub in batavia, the right one is the tub that fits the bathroom and lets its user get in and out with confidence.
 - [Tub-To-Shower Conversion in Batavia](https://local-business-guides.github.io/cinbath-batavia/tub-to-shower-conversion-batavia/): If you're asking about a tub-to-shower conversion in Batavia, it means removing the bathtub and building a shower in its place.
@@ -29,7 +29,7 @@
 - [Can I Hire a Contractor for Shower Safety in Batavia?](https://local-business-guides.github.io/cinbath-batavia/can-i-hire-a-contractor-for-shower-safety-in-batavia/): If you are asking, "can i hire a contractor for shower safety in batavia?" yes, you can hire a contractor to assess and improve safety in your shower.
 - [What Should I Ask a Contractor Before Hiring in Batavia?](https://local-business-guides.github.io/cinbath-batavia/what-should-i-ask-a-contractor-before-hiring-in-batavia/): If you are asking "what should i ask a contractor before hiring in batavia?", ask about the contractor's experience with your kind of project, what the writte
 - [Urgent Shower Replacement in Batavia After a Leak](https://local-business-guides.github.io/cinbath-batavia/urgent-shower-replacement-in-batavia-after-a-leak/): If you need urgent shower replacement in Batavia after a leak, first stop the water if you can do so safely and have the leak source and surrounding materials
-- [Tile contractor Batavia for Bathroom Projects](https://local-business-guides.github.io/cinbath-batavia/tile-contractor-batavia/): Tile contractor Batavia homeowners can plan bathroom tile updates with CinBath, from floors to showers. Call us today to discuss your project.
+- [Walk in shower Cincinnati: A Homeowner's Planning Guide](https://local-business-guides.github.io/cinbath-batavia/walk-in-shower-cincinnati/): Plan a walk in shower Cincinnati homeowners can use comfortably. Review fit, tile, and prep, then call CinBath in Batavia to discuss your project.
 - [Remodeler Batavia for Bathroom Renovation Planning](https://local-business-guides.github.io/cinbath-batavia/remodeler-batavia/): Remodeler Batavia homeowners can ask about bathroom updates, tile, and storage. Call CinBath in Batavia, OH to discuss the right scope for your home.
 - [Shower Remodeling Batavia Homeowners Can Plan With Care](https://local-business-guides.github.io/cinbath-batavia/shower-remodeling-batavia/): Shower Remodeling Batavia can improve comfort and daily use. See what to plan, what to ask, and how CinBath can help, then call to discuss your bathroom.
 
@@ -51,4 +51,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/cinbath-batavia/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/cinbath-batavia/news/rss.xml)
-- [Main resource site](https://cinbath-batavia-showers.localwebsites.chatgpt.site)
+- [Main resource site](https://cinbath-batavia.localwebsites.chatgpt.site)
